@@ -1,0 +1,1 @@
+reïmplementing mnist in pytorch for (my own) educational purposes.
